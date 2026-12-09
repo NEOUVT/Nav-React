@@ -1,0 +1,4 @@
+import { Link } from 'react-router-dom';
+export default function About() { return (
+<main><section className="hero"><div><span className="eyebrow">ABOUT US</span><h1>Marketing with a clear purpose.</h1><p>We help businesses connect with their customers through thoughtful digital strategies, creative content and measurable campaigns.</p></div><img src={import.meta.env.BASE_URL + "assets/team.svg"} alt="Team planning a digital strategy" /></section><section><h2>What drives us</h2><div className="cards"><article><h3>Our mission</h3><p>Make digital marketing accessible and effective for businesses of all sizes.</p></article><article><h3>Our approach</h3><p>Understand your goals, build a tailored strategy and measure what matters.</p></article><article><h3>Our values</h3><p>Transparency, creativity and continuous improvement.</p></article></div></section></main>
+); }
